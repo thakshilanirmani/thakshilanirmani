@@ -27,7 +27,7 @@ I enjoy collaborating with multidisciplinary teams to transform ideas into **pra
 - 👨‍💻 All of my projects are available at **[My GitHub](https://github.com/thakshilanirmani)**
 - 💬 Ask me about **Biomedical Devices, Embedded Systems, IoT**
 - 📫 How to reach me **weerapurawtn9@gmail.com**
-- 📄 Know about my experiences **[My CV](https://drive.google.com/file/d/1jSnXbZ7_no2XRVjcG3yFgLo9KlaRhQ74/view?usp=drive_link)**
+- 📄 Know about my experiences **[My CV](https://drive.google.com/file/d/1UOgU1ObVu0vjUie9ixVu8njgoxU2ycML/view?usp=sharing)**
 - ⚡ Fun fact **I love Hiking and Travelling**
 
 <p align="left">
